@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:gap/gap.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import '../bottom_nav_bar/bottom_nav_bar_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -27,10 +28,16 @@ class _SplashScreenState extends State<SplashScreen> {
     setState(() {});
   }
 
+  Future<void> isLogin() async{
+    await Future.delayed(Duration(seconds: 3));
+    Navigator.of(context).pushAndRemoveUntil(MaterialPageRoute(builder: (context) => BottomNavBarScreen()), (route) => false);
+  }
+
   @override
   void initState() {
     super.initState();
     getAppVersion();
+    isLogin();
   }
 
   @override
@@ -45,24 +52,37 @@ class _SplashScreenState extends State<SplashScreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            SpinKitFadingCircle(
+            Spacer(),
+
+            CircleAvatar(
+              minRadius: 100.0,
+              backgroundImage: AssetImage('assets/icons/app_icon.png')
+            ),
+            Gap(10.0),
+
+            Text('Calling App', style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold)),
+            Spacer(),
+
+            SpinKitThreeInOut(
               itemBuilder: (BuildContext context, int index) {
                 return DecoratedBox(
                   decoration: BoxDecoration(
                     color: index.isEven ? Colors.red : Colors.green,
+                    shape: BoxShape.circle
                   ),
                 );
               },
             ),
-            Gap(30.0),
+            Gap(20.0),
 
-            Text('Version: ${version ?? '1.0.0'}'),
+            Text('Version: ${version ?? '1.0.0'}', style: TextStyle(color: Colors.white, fontSize: 18)),
             Gap(10.0),
 
-            Text('Design & Developed by'),
+            Text('Design & Developed by', style: TextStyle(color: Colors.white, fontSize: 15)),
             Gap(5.0),
 
-            Text('Foysal Joarder')
+            Text('Md. Foysal Joarder', style: TextStyle(color: Colors.white, fontSize: 18)),
+            Gap(50.0)
           ],
         ),
       ),
