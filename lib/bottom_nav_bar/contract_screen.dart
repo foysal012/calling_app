@@ -11,7 +11,9 @@ class _ContractScreenState extends State<ContractScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
+      body: Container(
+        color: Colors.purple,
+      ),
     );
   }
 }

@@ -30,6 +30,9 @@ class _BottomNavBarScreenState extends State<BottomNavBarScreen> {
 
       bottomNavigationBar: BottomNavigationBar(
           currentIndex: currentIndex,
+          // fixedColor: Colors.indigo[100],
+          selectedItemColor: Colors.indigo,
+          unselectedItemColor: Colors.grey,
           onTap: (value) {
             currentIndex = value;
             setState(() {});
