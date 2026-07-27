@@ -35,7 +35,7 @@ class _ChatsScreenState extends State<ChatsScreen> {
                       title: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Text('Briliant Connect',
+                          Text('Calling App',
                             style: TextStyle(
                               fontSize: 18,
                               color: Colors.black,
