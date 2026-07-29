@@ -16,6 +16,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         title: Text('Settings'),
         centerTitle: false,
       ),
+
       body: Container(
         padding: EdgeInsets.all(10.0),
         child: SingleChildScrollView(
@@ -157,14 +158,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ),
         ),
       ),
-
-      floatingActionButton: FloatingActionButton(
-        onPressed: () {
-
-        },
-        backgroundColor: Colors.indigo,
-        child: Icon(Icons.person_add_alt, color: Colors.white),
-      ),
     );
   }
 }
@@ -183,7 +176,7 @@ class SettingsWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Icon(iconData, size: 40.0),
+        Icon(iconData, size: 40.0, color: Colors.black38),
         Gap(20.0),
 
         Column(
