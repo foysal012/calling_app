@@ -32,6 +32,7 @@ class _ChatsScreenState extends State<ChatsScreen> {
                     padding: const EdgeInsets.only(bottom: 10.0),
                     child: ListTile(
                       leading: Image.asset('assets/icons/app_icon.png'),
+
                       title: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -52,6 +53,7 @@ class _ChatsScreenState extends State<ChatsScreen> {
                           )
                         ],
                       ),
+
                       subtitle: Text('Mr. Foysal you have recharge 100 TK cash in',
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
