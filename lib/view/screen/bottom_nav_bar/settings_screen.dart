@@ -1,3 +1,4 @@
+import 'package:calling_app/view/screen/settings/my_balance_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import '../../widget/settings/settings_widget.dart';
@@ -43,114 +44,171 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.person,
                   title: 'Help',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+                    Navigator.of(context).push(MaterialPageRoute(builder: (context) => MyBalanceScreen()));
+                  },
                   iconData: Icons.money,
                   title: 'My Balance',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.image_search_sharp,
                   title: 'Paid Calls and credit History',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.message_sharp,
                   title: 'Personal message',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.settings_input_antenna,
                   title: 'Extended Services',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.sticky_note_2,
                   title: 'Stickers',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.person_add_outlined,
                   title: 'Invite Friends',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.now_widgets,
                   title: 'NID',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.notification_important,
                   title: 'Notifications',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.chat_bubble,
                   title: 'Chats settings',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.data_saver_on,
                   title: 'Data Storage Settings',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.text_fields,
                   title: 'Text Size',
                 ),
                 Gap(5.0),
           
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.data_exploration,
                   title: 'Low Data Usage',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.lock,
                   title: 'Privacy',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.webhook,
                   title: 'Brilliant Language',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.help,
                   title: 'Why Brilliant Connect?',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.privacy_tip_outlined,
                   title: 'Privacy Policy',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.app_blocking,
                   title: 'Appearance',
                 ),
                 Gap(5.0),
 
                 SettingsWidget(
+                  onTap: () {
+
+                  },
                   iconData: Icons.verified_sharp,
                   title: 'Version 3.6.4',
                 ),
