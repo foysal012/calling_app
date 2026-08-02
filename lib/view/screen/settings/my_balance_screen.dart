@@ -45,13 +45,28 @@ class _MyBalanceScreenState extends State<MyBalanceScreen> {
                 Text('Calling app to calling app free, but you may add credit to call mobiles and landlines at attactive rates using calling-out services'),
                 Gap(20.0),
 
-                Text('Packages'),
+                TextButton(
+                    onPressed: () {
+
+                    },
+                    child: Text('Packages')
+                ),
                 Gap(20.0),
 
-                Text('Call Rates'),
+                TextButton(
+                    onPressed: () {
+
+                    },
+                    child: Text('Call Rates'),
+                ),
                 Gap(20.0),
 
-                Text('SMS Rates'),
+                TextButton(
+                    onPressed: () {
+
+                    },
+                    child: Text('SMS Rates'),
+                ),
                 Gap(20.0),
 
 
